@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.26] - 2026-12-18
+
+### Change
+
+- **Dependencies**:
+  - Bumped version of `MongoDB.Driver` from `3.14.1` to `3.14.2`.
+
 ## [1.0.25] - 2026-11-20
 
 ### Change
